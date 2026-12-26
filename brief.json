@@ -1,0 +1,19 @@
+{
+  "version": "0.26.0",
+  "brand_baseline": "vivia-v0.4.18",
+  "brand": "vivia",
+  "artifact": "website",
+  "delivery": "browser",
+  "intent": "expand",
+  "motion": "standard",
+  "title": "五感の、その先へ。",
+  "audience": "viviaの思想とノートからの表現制作に初めて触れる読み手",
+  "goal": "試読と雨景を初めて開く人に入口を示し、転記用拡張を持つ人に導入方法を伝える。",
+  "outputs": [
+    "html"
+  ],
+  "identity": {
+    "symbol": "B01-R1",
+    "purpose": "concept"
+  }
+}

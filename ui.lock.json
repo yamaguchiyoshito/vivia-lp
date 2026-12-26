@@ -1,0 +1,18 @@
+{
+  "version": "0.3.0",
+  "commit": "9164d24ff31801bb535774a8569588aa0af88a95",
+  "sha256": {
+    "SHA256SUMS": "80b4391115ce450d2f871825d0f0adee99a9e0fa6183be3e1a584a8491e11921",
+    "ambient-clock.js": "5bd8b3cd2f4bff6d098632fe19b507811c092e683beb43b8ced1fc769b5a6885",
+    "control.css": "51c97b14bf010047ab866b2f7d8567a66c29ec37c783efd22f243df471b52b9e",
+    "control.js": "89b97ac5ac99e274791ec745b2d427fa49297fec348ee1b6dfdb3bca0663b4d8",
+    "controls-demo.html": "66f2852539f056c0565f04d37ec90ccc31a615a0c935b5cc9e54aebfef3cf5e7",
+    "controls.css": "712edf172dbab65e0c330eedeb227b5e505608c60f5f592a89a549337e269121",
+    "controls.json": "41893601fa1ee3300e1a1e596fbe3baf9199db0aa43d740b503770eede3116c0",
+    "frames.js": "887c85407b6639f69b0c25a9863b751d291c48d27a4a3b603193a8776d4ed39b",
+    "fullscreen.js": "f7da3801853e713a842a2d3448bfe505973ce6583d73880008bf978314084414",
+    "interface.css": "9ea41b0e3a7eca4f9720f5bb2eef11110aa85cf9ee4d567f02bb7893c7e05a8b",
+    "manifest.json": "1c59c6cb4e7e79ef400dde2876f3a48598b626676a30b3a4fa99d6d11da14fd8",
+    "runtime.json": "af86fe33c057c8eeef8a60fbddfda7a3ecb6218c7e29991fb8610b881f5db9a7"
+  }
+}

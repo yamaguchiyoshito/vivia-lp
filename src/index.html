@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>vivia. ｜ 五感の、その先へ。</title>
+  <meta name="description" content="日々の気づきを書き留め、思いがけない言葉に出会い直す場所。一節から読む「試読」と、題名が雨のように降る「雨景」を体験できます。">
+  <meta name="theme-color" content="#192822">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://yamaguchiyoshito.github.io/vivia-lp/">
+  <meta property="og:title" content="vivia. ｜ 五感の、その先へ。">
+  <meta property="og:description" content="一節から読む。雨の中で言葉に出会う。">
+  <meta property="og:image" content="https://yamaguchiyoshito.github.io/vivia-lp/pond.webp">
+  <meta property="og:image:alt" content="深緑の水面に浮かぶ一枚の葉と波紋">
+  <link rel="stylesheet" href="./ui/interface.css">
+  <link rel="stylesheet" href="./ui/controls.css">
+  <link rel="stylesheet" href="./site.css">
+  <script type="module" src="./light.js"></script>
+</head>
+<body id="top">
+  <a class="vv-skip" href="#reader">読む場所を選ぶ</a>
+  <svg class="symbols" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v20m-7-7 7 7 7-7"/></symbol>
+  </svg>
+  <main>
+    <div class="hero" data-playing="false">
+      <div class="water" aria-hidden="true">
+        <img src="./pond.webp" fetchpriority="high" alt="" width="1536" height="1024">
+        <div class="light"></div>
+      </div>
+      <header>
+        <a class="brand" href="#top" aria-label="vivia. トップ">
+          <img src="./concept-symbol-ivory.svg" width="50" height="50" alt="">vivia.
+        </a>
+        <nav aria-label="メイン">
+          <a href="#concept">考え方</a>
+          <a href="#reader">読む</a>
+          <a href="#capture">転記する</a>
+        </nav>
+      </header>
+      <div class="title-block">
+        <p class="motto" lang="en">morethan5</p>
+        <h1>五感の、<br>その先へ。</h1>
+        <p class="intro">vivia. は、日々の気づきを書き留め、<br>思いがけない言葉に出会い直す場所です。</p>
+        <div class="choices">
+          <a class="vv-button vv-primary" href="https://yamaguchiyoshito.github.io/vivia-reader/#shidoku">一節を試しに読む<svg aria-hidden="true"><use href="#out"/></svg></a>
+          <a class="sub" href="https://yamaguchiyoshito.github.io/vivia-reader/#rain">雨景を開く<svg aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </div>
+      <div class="bottom">
+        <a href="#concept" class="below" aria-label="vivia. の考え方へ"><svg aria-hidden="true"><use href="#down"/></svg><span lang="en">Scroll</span></a>
+        <button type="button" class="vv-button" id="motion" hidden>
+          <span>光の動きを止める</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M9 6v12m6-12v12"/><path class="play" d="M8 5v14l10-7z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <section id="concept" class="section columns" aria-labelledby="thought">
+      <div>
+        <p class="kicker" lang="en">Concept</p>
+        <h2 id="thought">ひとつの言葉で、<br>見えるものが増える。</h2>
+      </div>
+      <div class="essay">
+        <p>「葉脈」という言葉を覚えた日から、緑のかたまりだった木の葉に、細い道が見えるようになる。</p>
+        <p>本の一節や、誰かとの会話にも、そんな瞬間があります。知ることで、世界の感じ方が変わる。私たちは、この知性のはたらきを五感の先にある感覚と捉え、<span lang="en">morethan5</span> と呼んでいます。</p>
+        <p>そのとき、何が、どう見えるようになったのか。<br>vivia. に書き留めているのは、その変化です。</p>
+      </div>
+    </section>
+
+    <section id="reader" class="section" aria-labelledby="ways">
+      <div class="section-head">
+        <p class="kicker" lang="en">Reader</p>
+        <h2 id="ways">二つの読み方</h2>
+      </div>
+      <div class="routes">
+        <a href="https://yamaguchiyoshito.github.io/vivia-reader/#shidoku" aria-labelledby="trial">
+          <div class="plate"><img src="./reading.webp" alt="木漏れ日の差す机の上に開いた本" width="1774" height="887" loading="lazy"></div>
+          <h3 id="trial">試読 <span>一節から読む</span><svg aria-hidden="true"><use href="#out"/></svg></h3>
+          <p>まずは短い一節を。気になった言葉を押すと、前後の文章が開きます。左右にめくって、次の一節へ。</p>
+        </a>
+        <a href="https://yamaguchiyoshito.github.io/vivia-reader/#rain" aria-labelledby="rain">
+          <div class="plate rain"><img src="./reading.webp" alt="雨粒のついた窓越しに見える霧の湖と山並み" width="1774" height="887" loading="lazy"></div>
+          <h3 id="rain">雨景 <span>降る言葉を眺める</span><svg aria-hidden="true"><use href="#out"/></svg></h3>
+          <p>風景の中に、記事の題名が雨のように降ります。ふと目にとまった題名を選ぶと、元の記事を読めます。</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="capture" aria-labelledby="keep">
+      <div class="section columns">
+        <div>
+          <p class="kicker" lang="en">Capture</p>
+          <h2 id="keep">気づいた瞬間を、<br>書き留める。</h2>
+        </div>
+        <div>
+          <p class="essay">Chrome 拡張「vivia 転記」を使うと、Kindle のハイライトやメモ、ChatGPT の回答と図を、内容を確認してから Cosense の vivia に残せます。</p>
+          <details id="install">
+            <summary>転記ツールの導入手順<span class="plus" aria-hidden="true"></span></summary>
+            <p>配布用の ZIP をお持ちの方が対象です。転記には、Cosense の vivia への編集権限が必要です。</p>
+            <ol>
+              <li>パソコン版 Chrome 116 以上で <code>chrome://extensions/</code> を開き、「デベロッパー モード」をオンにします。</li>
+              <li>ZIP を展開します。「パッケージ化されていない拡張機能を読み込む」から、直下に <code>manifest.json</code> がある <code>extension</code> フォルダーを選びます。</li>
+              <li>同じ Chrome プロファイルで Cosense にログインします。図も送る場合は、プロジェクトの画像の保存先を Cosense に設定します。</li>
+              <li>ChatGPT で「vivia へ転記」、または日本版 Kindle ノートで「Kindle → vivia」を開き、転記する内容と出典を確認してから保存します。</li>
+            </ol>
+            <p>図の撮影には全サイトへのアクセス許可を使います。導入前に、配布元と要求される権限を確認してください。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span class="wordmark">vivia.</span>
+    <a href="#top">ページの先頭へ<svg aria-hidden="true"><use href="#down"/></svg></a>
+  </footer>
+</body>
+</html>
