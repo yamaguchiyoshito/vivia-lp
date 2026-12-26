@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "product": "lp",
+  "screens": [
+    {
+      "id": "cover",
+      "title": "表紙",
+      "hash": "#top",
+      "source": "src/light.js",
+      "component": "光の停止・再開ボタン",
+      "expression": "水面に差す光",
+      "summary": "水面と葉は静止したまま、光の強さだけを変える。縦長の画面では写真の下に見出しを置く。",
+      "action": "光を止めて再開するか、「読む」から二つの読み方を試せます。"
+    },
+    {
+      "id": "routes",
+      "title": "二つの読み方",
+      "hash": "#reader",
+      "source": "src/index.html",
+      "component": "写真付きの読み方選択",
+      "expression": "木漏れ日と雨の対比",
+      "summary": "一節を読む「試読」と、降る題名を眺める「雨景」を、写真と短い言葉で並べる。",
+      "action": "写真を押すと架空の一例が開きます。同じ写真をもう一度押すと閉じます。"
+    },
+    {
+      "id": "install",
+      "title": "転記の導入",
+      "hash": "#capture",
+      "source": "src/index.html",
+      "component": "導入手順の開閉",
+      "expression": "見出しと解説の二段組み",
+      "summary": "転記できる内容を先に示し、必要な人だけが環境や権限を確認できる構成。",
+      "action": "「転記ツールの導入手順」で説明を開閉できます。インストールや転記は行いません。"
+    }
+  ]
+}
